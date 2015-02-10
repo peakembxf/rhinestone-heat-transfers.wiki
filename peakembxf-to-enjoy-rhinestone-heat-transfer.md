@@ -1,0 +1,7 @@
+Peakembxf is a manufacturer of rhinestone iron on transfer, custom wholesale [rhinestone heat transfers](http://www.peakembxf.com), hotfix rhinestones, rhinestone buttons, embroidery lace. We offer rhinestone transfers, custom rhinestone transfers, hotfix rhinestones, glitter transfers and sequin transfers. We have over 10 years of experience and good reputations in this field by supplying superior quality rhinestone iron on transfers at competitive prices in the world market. Let Peakembxf to be your One Stop Wholesale Rhinestone Transfers Supplier.
+
+We guarantee high quality and ultra-low price of rhinestone transfers. We will be responsible for any quality problem of our products. Persisting in the policy of "quality, time and mutual benefits", our corporation has become an expert manufacturer of rhinestone transfers and motifs. With double quality inspection systems and timely delivery, our Rhinestone Iron On Transfers, rhinestone buttons, and embroidery lace are popular in the USA and Europe. If you have any queries, please feel free to contact us.
+
+Peakembxf offer custom rhinestone transfers, rhinestone transfers, hotfix rhinestones, rhinestone buttons, and embroidery lace. We have over 10 years of experience and good reputations in this field by supplying superior quality merchandises at competitive prices in the world market.  If you have any queries, please feel free to Email Us: sales@peakembxf.com
+
+![](http://peakembxf.com/u_file/product/14_12_11/s_353dd89fae.jpg)
